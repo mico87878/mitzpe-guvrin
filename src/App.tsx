@@ -12,39 +12,27 @@ export default function App() {
 
         {/* שכבת תוכן */}
         <div className="relative z-10 flex flex-col min-h-[calc(100vh-24px)] sm:min-h-[calc(100vh-32px)] md:min-h-[calc(100vh-48px)] p-4 sm:p-6 md:p-8 gap-6">
-          {/* Navbar */}
-          <nav className="bg-white/60 backdrop-blur-md rounded-2xl shadow-sm ps-3 sm:ps-4 pe-2 py-2 w-full sm:w-auto flex items-center gap-3 sm:gap-6">
-            <img
-              src={`${import.meta.env.BASE_URL}images/logo.jpeg`}
-              alt="שכונת מצפה גוברין"
-              className="h-8 sm:h-9 w-auto object-contain"
-            />
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ms-auto bg-black text-white text-sm font-medium px-4 sm:px-5 py-2 rounded-xl hover:bg-gray-800 transition-colors"
-            >
-              דברו איתי בוואטסאפ
-            </a>
-          </nav>
-
-          {/* Spacer */}
-          <div className="flex-1 min-h-[2rem]" />
-
-          {/* שורה תחתונה — כותרת + כרטיס הסימולטור */}
-          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
-            <p className="text-white text-3xl sm:text-4xl xl:text-5xl font-medium leading-tight drop-shadow-lg lg:max-w-lg xl:max-w-2xl shrink-0">
-              פתרון מימון
-              <br />
-              מצפה{' '}
-              <span style={{ fontFamily: "'Frank Ruhl Libre', serif", fontWeight: 400 }}>גוברין</span>
-            </p>
-
-            <div className="w-full lg:w-[min(520px,48%)] shrink-0">
-              <Simulator />
+          {/* לוגו מוגדל, ממורכז — ללא פס עליון */}
+          <div className="flex justify-center shrink-0">
+            <div className="bg-white/90 backdrop-blur-sm rounded-2xl shadow-md px-4 py-3">
+              <img
+                src={`${import.meta.env.BASE_URL}images/logo.jpeg`}
+                alt="שכונת מצפה גוברין"
+                className="h-16 sm:h-20 md:h-24 w-auto object-contain"
+              />
             </div>
           </div>
+
+          {/* מרווח עליון (מתכווץ כשהכרטיס גבוה) */}
+          <div className="flex-1" />
+
+          {/* הסימולטור עצמו — ממורכז אופקית */}
+          <div className="w-full max-w-[540px] mx-auto shrink-0">
+            <Simulator />
+          </div>
+
+          {/* מרווח תחתון לאיזון אנכי */}
+          <div className="flex-1" />
         </div>
       </div>
 

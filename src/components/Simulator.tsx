@@ -202,12 +202,17 @@ export default function Simulator() {
 
   return (
     <div className="bg-white rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden p-4 sm:p-6 flex flex-col gap-4">
-      <h2 className="text-xl sm:text-2xl font-semibold text-black tracking-tight">
-        בדקו כמה מימון תוכלו לקבל
-      </h2>
+      <div className="flex flex-col gap-1">
+        <h2 className="text-xl sm:text-2xl font-semibold text-black tracking-tight">מימון מצפה גוברין</h2>
+        <p className="text-sm text-gray-500 leading-snug">
+          קבלו תשובה תוך דקה כמה הלוואה תוכלו לקבל
+        </p>
+      </div>
 
       <div className="bg-gray-50 rounded-2xl px-4 py-2.5 flex items-center justify-between gap-3">
-        <span className="text-xs text-gray-500 font-medium">אנונימי לחלוטין · ללא השארת פרטים</span>
+        <span className="text-xs text-gray-500 font-medium">
+          הסימולטור אנונימי ואין צורך להשאיר פרטים אישיים
+        </span>
         <a
           href={whatsappUrl}
           target="_blank"
