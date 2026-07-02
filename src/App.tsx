@@ -12,8 +12,8 @@ export default function App() {
 
         {/* שכבת תוכן */}
         <div className="relative z-10 flex flex-col min-h-[calc(100vh-24px)] sm:min-h-[calc(100vh-32px)] md:min-h-[calc(100vh-48px)] p-4 sm:p-6 md:p-8 gap-6">
-          {/* לוגו מוגדל, ממורכז — ללא פס עליון */}
-          <div className="flex justify-center shrink-0">
+          {/* לוגו מוגדל, בצד ימין (RTL) — ללא פס עליון */}
+          <div className="flex justify-start shrink-0">
             <div className="bg-white/90 backdrop-blur-sm rounded-2xl shadow-md px-4 py-3">
               <img
                 src={`${import.meta.env.BASE_URL}images/logo.jpeg`}
